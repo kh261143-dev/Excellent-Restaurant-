@@ -1,0 +1,379 @@
+:root {
+--bg: #120d09;
+--surface: #1e1510;
+--surface-2: #281c15;
+--text: #fff7ed;
+--muted: #d6be9c;
+--orange: #f97316;
+--gold: #eab308;
+--border: rgba(234, 179, 8, 0.28);
+}
+
+
+
+
+{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+
+
+
+body {
+min-height: 100vh;
+font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+color: var(--text);
+background:
+radial-gradient(circle at 15% 0%, rgba(249, 115, 22, 0.22), transparent 45%),
+radial-gradient(circle at 85% 10%, rgba(234, 179, 8, 0.16), transparent 40%),
+var(--bg);
+line-height: 1.6;
+}
+
+
+
+
+/* Header & Navigation */
+header {
+position: sticky;
+top: 0;
+z-index: 10;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 1rem;
+flex-wrap: wrap;
+padding: 1rem 2rem;
+background: rgba(18, 13, 9, 0.88);
+backdrop-filter: blur(10px);
+border-bottom: 1px solid var(--border);
+}
+
+
+
+
+header img[src*="logo"] {
+width: 56px;
+height: 56px;
+object-fit: cover;
+border-radius: 14px;
+border: 2px solid var(--gold);
+}
+
+
+
+
+header h2 {
+font-size: 1.2rem;
+color: var(--gold);
+margin-right: auto;
+}
+
+
+
+
+nav {
+display: flex;
+gap: 0.65rem;
+}
+
+
+
+
+nav a {
+text-decoration: none;
+color: var(--text);
+font-weight: 600;
+padding: 0.5rem 1rem;
+border-radius: 999px;
+border: 1px solid var(--border);
+background: var(--surface);
+transition: 0.2s ease;
+}
+
+
+
+
+nav a:hover {
+color: var(--bg);
+background: linear-gradient(135deg, var(--gold), var(--orange));
+border-color: transparent;
+}
+
+
+
+
+/* Main Layout */
+main {
+max-width: 980px;
+margin: 2.5rem auto;
+padding: 0 1.25rem;
+}
+
+
+
+
+h1 {
+font-size: clamp(1.9rem, 4vw, 2.8rem);
+text-align: center;
+margin-bottom: 1.5rem;
+background: linear-gradient(90deg, var(--gold), var(--orange));
+-webkit-background-clip: text;
+background-clip: text;
+color: transparent;
+}
+
+
+
+
+main > h2 {
+color: var(--gold);
+font-size: 1.35rem;
+margin: 1.5rem 0 0.85rem;
+border-left: 4px solid var(--orange);
+padding-left: 0.75rem;
+}
+
+
+
+
+/* Menu Table (index.html) */
+table {
+width: 100%;
+border-collapse: separate;
+border-spacing: 0 0.75rem;
+}
+
+
+
+
+thead th {
+color: var(--gold);
+font-size: 0.9rem;
+text-transform: uppercase;
+letter-spacing: 0.05em;
+text-align: left;
+padding: 0 1rem 0.25rem;
+}
+
+
+
+
+tbody tr {
+background: var(--surface);
+box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+
+
+tbody tr:hover {
+transform: translateY(-2px);
+box-shadow: 0 14px 30px rgba(249, 115, 22, 0.18);
+}
+
+
+
+
+tbody td {
+padding: 0.9rem 1rem;
+border-top: 1px solid var(--border);
+border-bottom: 1px solid var(--border);
+vertical-align: middle;
+}
+
+
+
+
+tbody td:first-child {
+width: 115px;
+border-left: 4px solid var(--orange);
+border-radius: 14px 0 0 14px;
+}
+
+
+
+
+tbody td:nth-child(2) {
+font-weight: 700;
+font-size: 1.05rem;
+}
+
+
+
+
+tbody td:last-child {
+border-right: 1px solid var(--border);
+border-radius: 0 14px 14px 0;
+color: var(--gold);
+font-weight: 700;
+white-space: nowrap;
+}
+
+
+
+
+table img {
+width: 90px;
+height: 72px;
+object-fit: cover;
+border-radius: 10px;
+border: 1px solid rgba(234, 179, 8, 0.45);
+display: block;
+}
+
+
+
+
+/* Chef's Pick Box */
+h3 {
+margin-top: 2rem;
+color: var(--orange);
+font-size: 1.25rem;
+}
+
+
+
+
+h3 + p {
+margin-top: 0.5rem;
+padding: 1rem 1.25rem;
+border-radius: 14px;
+background: linear-gradient(135deg, rgba(249, 115, 22, 0.16), rgba(234, 179, 8, 0.1));
+border: 1px solid var(--border);
+color: var(--text);
+}
+
+
+
+
+/* Login Form (Login.HTML) */
+#loginForm {
+max-width: 440px;
+margin: 0 auto;
+padding: 2rem;
+border-radius: 20px;
+background: var(--surface);
+border: 1px solid var(--border);
+box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
+
+
+
+
+#loginForm label {
+display: block;
+color: var(--muted);
+font-size: 0.92rem;
+margin-bottom: 0.35rem;
+}
+
+
+
+
+#loginForm input[type="text"],
+#loginForm input[type="password"] {
+width: 100%;
+padding: 0.8rem 0.95rem;
+border-radius: 12px;
+border: 1px solid rgba(234, 179, 8, 0.35);
+background: var(--surface-2);
+color: var(--text);
+font-size: 1rem;
+outline: none;
+}
+
+
+
+
+#loginForm input:focus {
+border-color: var(--orange);
+box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.25);
+}
+
+
+
+
+#togglePass {
+margin-top: 0.55rem;
+padding: 0.4rem 0.85rem;
+border-radius: 8px;
+border: 1px solid var(--border);
+background: transparent;
+color: var(--gold);
+cursor: pointer;
+font-weight: 600;
+}
+
+
+
+
+#loginForm button[type="submit"] {
+width: 100%;
+margin-top: 1rem;
+padding: 0.9rem 1.2rem;
+border: none;
+border-radius: 12px;
+background: linear-gradient(135deg, var(--gold), var(--orange));
+color: var(--bg);
+font-size: 1rem;
+font-weight: 800;
+cursor: pointer;
+}
+
+
+
+
+main p:has(a[href="index.html"]),
+main p:has(#forgotLink) {
+text-align: center;
+margin-top: 0.9rem;
+}
+
+
+
+
+main a {
+color: var(--gold);
+text-decoration: none;
+}
+
+
+
+
+main a:hover {
+text-decoration: underline;
+}
+
+
+
+
+/* Footer */
+footer {
+margin-top: 3.5rem;
+padding: 1.75rem 1.25rem;
+text-align: center;
+background: var(--surface);
+border-top: 1px solid var(--border);
+color: var(--muted);
+}
+
+
+
+
+footer a {
+color: var(--gold);
+text-decoration: none;
+margin: 0 0.6rem;
+font-weight: 600;
+}
+
+
+
+
+footer a:hover {
+color: var(--orange);
+}
